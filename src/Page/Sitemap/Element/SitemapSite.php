@@ -52,6 +52,6 @@ class SitemapSite extends SitemapElement
 
     protected function getLocation(): string
     {
-        return Application::getApplicationURL() . '/sitemap_' . $this->site->getSiteID() . '.xml';
+        return $this->site->getSiteCanonicalURL() . 'sitemap_' . $this->site->getSiteID() . '.xml';
     }
 }
