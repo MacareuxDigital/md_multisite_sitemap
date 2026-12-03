@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: md_multisite_sitemap 0.9.1\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: wtflm\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-03T17:03:43+02:00\n"
+"PO-Revision-Date: 2026-12-03T17:03:43+02:00\n"
+"Language: fi_FI\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: packages/md_multisite_sitemap/install/tasks.xml:7
+msgid "SEO and Search"
+msgstr "SEO ja haku"
+
+#: packages/md_multisite_sitemap/controller.php:55
+msgid "Macareux Multisite Sitemap"
+msgstr "Macareux monisivuston sivukartta"
+
+#: packages/md_multisite_sitemap/controller.php:65
+msgid "A package contains a task to generate multisite sitemap.xml."
+msgstr "Paketti sisältää automaatiotehtävän monisivuston sitemap.xml-sivukartan luomiseksi."
+
+#: packages/md_multisite_sitemap/src/Page/Sitemap/Element/SitemapIndexHeader.php:25
+msgid "The sitemap XML header should be the first element."
+msgstr "Sivukartan XML-otsikko pitäisi olla ensimmäinen elementti."
+
+#: packages/md_multisite_sitemap/src/Page/Sitemap/Element/SitemapSite.php:44
+msgid "The sitemap XML page should not be the first element."
+msgstr "Sivukartan XML-sivun ei pitäisi olla ensimmäinen elementti."
+
+#: packages/md_multisite_sitemap/src/Page/Sitemap/Command/GenerateMultisiteSitemapCommandHandler.php:39
+#: packages/md_multisite_sitemap/src/Page/Sitemap/Command/GenerateMultisiteSitemapIndexCommandHandler.php:28
+#, php-format
+msgid "Sitemap URL available at: %s"
+msgstr "Sivukartta on saatavilla URLissa: %s"
+
+#: packages/md_multisite_sitemap/src/Task/Controller/GenerateMultisiteSitemapController.php:21
+msgid "Generate Multisite Sitemap"
+msgstr "Luo monisivuston sivukartta"
+
+#: packages/md_multisite_sitemap/src/Task/Controller/GenerateMultisiteSitemapController.php:26
+msgid "Creates multiple sitemap.xml at the root of your site."
+msgstr "Luo monisivuston sitemap.xml-sivukartan sivustosi juureen."
+
+#: packages/md_multisite_sitemap/src/Task/Controller/GenerateMultisiteSitemapController.php:40
+msgid "Generation of sitemap.xml started."
+msgstr "Sivukartan sitemap.xml luonti aloitettu."
